@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "JobPortal",
+    "slug": "JobPortal",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "newArchEnabled": false,
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#084F2A",
+        "foregroundImage": "./assets/logo_ysp.png"
+      },
+      "permissions": [],
+      "package": "com.anonymous.JobPortal"
+    },
+    "web": {
+      "favicon": "./assets/logo_ysp.png"
+    },
+    "plugins": [
+      "expo-font",
+      "@react-native-community/datetimepicker",
+      "expo-image-picker",
+      "expo-web-browser",
+      "expo-sharing"
+    ]
+  }
+}
