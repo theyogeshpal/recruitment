@@ -12,14 +12,14 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#084F2A",
-        "foregroundImage": "./assets/logo_ysp.png"
+        "backgroundColor": "#FFFFFF",
+        "foregroundImage": "./assets/icon.png"
       },
       "permissions": [],
       "package": "com.anonymous.JobPortal"
     },
     "web": {
-      "favicon": "./assets/logo_ysp.png"
+      "favicon": "./assets/icon.png"
     },
     "plugins": [
       "expo-font",
